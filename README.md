@@ -58,7 +58,7 @@ Skyblock cho Minecraft **PE + Java**, 2 người chơi chung
 
 **Cấu hình đã tinh chỉnh cho:** 2 CPU · 2 GB RAM · 2 người
 
-1. Tải `skyblock-pika-2-2.zip` ở mục [Releases](../../releases/latest)
+1. Tải `skyblock-public.zip` ở mục [Releases](../../releases/latest)
 2. Tắt server trên host, sao lưu dữ liệu cũ
 3. Upload zip vào thư mục gốc rồi giải nén
 4. Chọn Paper / `server.jar`, Java 25 nếu panel có
@@ -75,8 +75,8 @@ Host cấp cổng khác thì sửa `server-port` trong `server.properties`, cổ
 
 ## ⚠️ Lưu ý
 
-- Server chạy **offline mode**: ai đặt trùng nick op sẽ có quyền op, nên đổi hoặc xóa `ops.json` trước khi mở cho người lạ
-- Bản tải hiện tại **còn dữ liệu chơi thử** (op, chế độ creative)
+- Server chạy **offline mode**: ai cũng đặt nick tùy ý được, đừng cấp op cho nick dễ đoán. Bản tải chưa có op, tự thêm bằng lệnh `op <nick>` trong console
+- Dữ liệu người chơi thử đã được xóa. Server đang để chế độ creative, muốn chơi sinh tồn thì đổi `gamemode=survival` trong `server.properties`
 - Chưa chạy thử trên host Pika và chưa thử đủ 2 người
 
 ---
