@@ -76,7 +76,7 @@ Host cấp cổng khác thì sửa `server-port` trong `server.properties`, cổ
 ## ⚠️ Lưu ý
 
 - Server chạy **offline mode**: ai cũng đặt nick tùy ý được, đừng cấp op cho nick dễ đoán. Bản tải chưa có op, tự thêm bằng lệnh `op <nick>` trong console
-- Dữ liệu người chơi thử đã được xóa. Server đang để chế độ creative, muốn chơi sinh tồn thì đổi `gamemode=survival` trong `server.properties`
+- Dữ liệu người chơi thử đã được xóa. Chế độ mặc định là **sinh tồn**
 - Chưa chạy thử trên host Pika và chưa thử đủ 2 người
 
 ---
