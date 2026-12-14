@@ -2,7 +2,7 @@
 
 # 🌌 World in Skyblock MP
 
-**16 hòn đảo · Từ một cục Đá tới Rồng Ender**
+**16 hòn đảo · Từ 1 hòn đảo Sky Block tới Rồng Ender**
 
 Skyblock cho Minecraft **PE + Java**, 2 người chơi chung
 
@@ -24,7 +24,7 @@ Skyblock cho Minecraft **PE + Java**, 2 người chơi chung
 
 | # | Đảo | Ở đó có gì |
 |---|---|---|
-| 1 | 🪨 Đá | Bắt đầu từ một cục đá |
+| 1 | 🪨 Đá | Bắt đầu từ 1 hòn đảo Sky Block |
 | 2 | ⛏️ Mỏ | Quặng hồi mỗi 5 phút, có gacha đồ hiếm |
 | 3 | 🌾 Nông Trại | Trồng trọt và chăn nuôi |
 | 4 | 🏘️ Dân Làng | Làng xóm và trao đổi |
