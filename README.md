@@ -69,9 +69,9 @@ Skyblock cho Minecraft **PE + Java**, 2 người chơi chung
 | Bản | Cổng mặc định | Ghi chú |
 |---|---|---|
 | Java 1.21.8 | TCP `25565` | |
-| PE / Bedrock | UDP `19132` | Host phải mở UDP |
+| PE / Bedrock | `25015` (cổng phụ) | Host phải mở TCP và UDP, không trùng cổng PC |
 
-Host cấp cổng khác thì sửa `server-port` trong `server.properties`, cổng PE sửa trong `plugins/Geyser-Spigot/config.yml`.
+Host cấp cổng khác thì sửa `server-port` trong `server.properties`, cổng PE sửa trong `plugins/Geyser-Spigot/config.yml`. PE báo lỗi "Terracotta": kiểm tra cổng này và điền địa chỉ host vào `signaling > advertise-addresses`.
 
 ## ⚠️ Lưu ý
 
